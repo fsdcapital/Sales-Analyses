@@ -1,0 +1,447 @@
+================================================================================
+SHAPE: (739831, 80)
+================================================================================
+
+### COLUMNS: dtype | non-null | null% | nunique ###
+  Tipo_NF                        str              nn= 739831 null%=  0.0 nunique=3
+  Codigo_Empresa                 int64            nn= 739831 null%=  0.0 nunique=13
+  Empresa                        str              nn= 739831 null%=  0.0 nunique=14
+  Codigo_Filial                  int64            nn= 739831 null%=  0.0 nunique=32
+  Filial                         str              nn= 739831 null%=  0.0 nunique=84
+  Competencia                    datetime64[us]   nn= 739831 null%=  0.0 nunique=19
+  Emissao                        datetime64[us]   nn= 739831 null%=  0.0 nunique=577
+  Entrada                        datetime64[us]   nn= 739831 null%=  0.0 nunique=508
+  Serie                          str              nn= 739831 null%=  0.0 nunique=41
+  Nota                           int64            nn= 739831 null%=  0.0 nunique=119444
+  Cod_Cli_For                    int64            nn= 739831 null%=  0.0 nunique=9866
+  Cliente_Fornecedor             str              nn= 739771 null%=  0.0 nunique=5275
+  Codigo_Ramo                    str              nn= 739831 null%=  0.0 nunique=20
+  Ramo                           str              nn= 717179 null%=  3.1 nunique=16
+  Cod_Grupo                      int64            nn= 739831 null%=  0.0 nunique=3312
+  Grupo                          str              nn= 738737 null%=  0.1 nunique=3304
+  Endereco                       str              nn= 739831 null%=  0.0 nunique=5839
+  Numero                         str              nn= 739831 null%=  0.0 nunique=2296
+  Bairro                         str              nn= 739828 null%=  0.0 nunique=3184
+  Estado                         str              nn= 739831 null%=  0.0 nunique=25
+  Cidade                         str              nn= 739831 null%=  0.0 nunique=1454
+  CEP                            int64            nn= 739831 null%=  0.0 nunique=4527
+  Pais                           str              nn= 739831 null%=  0.0 nunique=11
+  Item                           int64            nn= 739831 null%=  0.0 nunique=42
+  Transacao                      str              nn= 739831 null%=  0.0 nunique=58
+  Pedido_OC                      int64            nn= 739831 null%=  0.0 nunique=65075
+  Cod_Produto                    str              nn= 739831 null%=  0.0 nunique=819
+  Produto                        str              nn= 739831 null%=  0.0 nunique=884
+  Cod_Familia                    str              nn= 739831 null%=  0.0 nunique=56
+  Familia                        str              nn= 739830 null%=  0.0 nunique=64
+  Deposito                       str              nn= 738911 null%=  0.1 nunique=233
+  Agrupamento                    str              nn= 652323 null%= 11.8 nunique=20
+  Qtd_Estoque                    float64          nn= 739831 null%=  0.0 nunique=11877
+  UN_Estoque                     str              nn= 739831 null%=  0.0 nunique=6
+  Preco_UN                       float64          nn= 739831 null%=  0.0 nunique=11505
+  Qtd_Faturada                   float64          nn= 739831 null%=  0.0 nunique=11936
+  UN_Faturada                    str              nn= 739831 null%=  0.0 nunique=12
+  Qtde_Derivacao                 float64          nn= 686429 null%=  7.2 nunique=31
+  Derivacao                      str              nn= 688472 null%=  6.9 nunique=76
+  Qtd_Embalgem                   float64          nn= 690853 null%=  6.6 nunique=3
+  CX_360                         float64          nn= 739633 null%=  0.0 nunique=14239
+  Embalagem                      str              nn= 739831 null%=  0.0 nunique=27
+  Preco_Faturado                 float64          nn= 739831 null%=  0.0 nunique=11510
+  Valor_Bruto                    float64          nn= 739831 null%=  0.0 nunique=53483
+  Valor_Desconto                 float64          nn= 739831 null%=  0.0 nunique=43112
+  Valor_Liquido                  float64          nn= 739831 null%=  0.0 nunique=102183
+  Perc_Desconto                  float64          nn= 739831 null%=  0.0 nunique=71
+  Situacao                       str              nn= 739831 null%=  0.0 nunique=2
+  Cod_Refer                      int64            nn= 739831 null%=  0.0 nunique=8095
+  Data_Cadastro                  datetime64[us]   nn= 739831 null%=  0.0 nunique=1706
+  Representante                  str              nn= 737602 null%=  0.3 nunique=106
+  Valor_Icms                     float64          nn= 739831 null%=  0.0 nunique=8776
+  Valor_Pis                      float64          nn= 739831 null%=  0.0 nunique=5755
+  Valor_Cofins                   float64          nn= 739831 null%=  0.0 nunique=5160
+  Nome_Marca                     str              nn= 739831 null%=  0.0 nunique=12
+  tipo                           str              nn= 693053 null%=  6.3 nunique=5
+  km                             float64          nn= 642737 null%= 13.1 nunique=290
+  CX360_IND                      float64          nn= 739831 null%=  0.0 nunique=8568
+  Valor_Bruto_Total              float64          nn= 739831 null%=  0.0 nunique=52348
+  cod_transportadora             int64            nn= 739831 null%=  0.0 nunique=230
+  nome_transportadora            str              nn= 434828 null%= 41.2 nunique=218
+  agrupamento_embalagem          str              nn= 527607 null%= 28.7 nunique=33
+  Cod_Derivacao                  str              nn= 739831 null%=  0.0 nunique=158
+  Qtde_Nova                      float64          nn= 686429 null%=  7.2 nunique=31
+  Cod_Situacao                   int64            nn= 739831 null%=  0.0 nunique=2
+  frete_item                     float64          nn= 739831 null%=  0.0 nunique=1010
+  Cod_Representante              float64          nn= 737602 null%=  0.3 nunique=109
+  Dia_Competencia                datetime64[us]   nn= 739831 null%=  0.0 nunique=511
+  CNPJ_Cliente                   int64            nn= 739831 null%=  0.0 nunique=6661
+  IE_Cliente                     str              nn= 739831 null%=  0.0 nunique=5953
+  COR                            str              nn= 634706 null%= 14.2 nunique=5
+  Desc_SellOut                   float64          nn= 204067 null%= 72.4 nunique=5424
+  Valor_ICMSREDUZIDO             float64          nn= 739831 null%=  0.0 nunique=1634
+  Valor_ISS                      float64          nn= 739831 null%=  0.0 nunique=93
+  VlrCnv2_der                    float64          nn= 691991 null%=  6.5 nunique=22
+  longitudeFilial                float64          nn= 739831 null%=  0.0 nunique=36
+  latitudeFilial                 float64          nn= 739831 null%=  0.0 nunique=36
+  longitude                      float64          nn= 739827 null%=  0.0 nunique=1899
+  latitude                       float64          nn= 739827 null%=  0.0 nunique=1915
+  Frete_terceiro                 int64            nn= 739831 null%=  0.0 nunique=1
+
+### DATE RANGES ###
+  Competencia: 2025-01-01 00:00:00 -> 2026-11-01 00:00:00
+  Emissao: 2024-01-09 00:00:00 -> 2026-11-03 00:00:00
+  Entrada: 2025-01-02 00:00:00 -> 2026-05-24 00:00:00
+  Data_Cadastro: 1900-12-31 00:00:00 -> 2026-05-21 00:00:00
+  Dia_Competencia: 2025-01-01 00:00:00 -> 2026-11-03 00:00:00
+
+### ROWS by Competencia YEAR ###
+_ano
+2025    486292
+2026    253539
+
+### ROWS by Competencia MONTH ###
+_ym
+2025-01    50583
+2025-02    42847
+2025-03    40075
+2025-04    40852
+2025-05    38980
+2025-06    37486
+2025-07    39117
+2025-08    37425
+2025-09    38553
+2025-10    41142
+2025-11    38560
+2025-12    40672
+2026-01    51994
+2026-02    49283
+2026-03    58474
+2026-04    59895
+2026-05    33891
+2026-10        1
+2026-11        1
+
+### Tipo_NF (nunique=3) top15 ###
+Tipo_NF
+NF Venda        561491
+NF Devolução    177420
+NF Serviço         920
+
+### tipo (nunique=5) top15 ###
+tipo
+FATURAMENTO    509545
+DEVOLUÇÃO      170554
+NaN             46778
+ESTORNO          6856
+BONIFICADO       6058
+PERDA              40
+
+### Situacao (nunique=2) top15 ###
+Situacao
+Fechada     739800
+Digitada        31
+
+### Cod_Situacao (nunique=2) top15 ###
+Cod_Situacao
+2    739800
+1        31
+
+### Empresa (nunique=14) top15 ###
+Empresa
+Gr. Faria                       364503
+Katayama                         94490
+GRANJA BL ES                     63826
+Uruave Ltda                      46754
+Vitagema                         44088
+ASA                              35366
+OVOS BL                          23211
+Tamago                           22551
+Josidith                         17011
+GRANJA BL GO                     16512
+Prod.Rural                        6758
+Iana Adubo                        2246
+Global Hatch Avicultura LTDA      2053
+BL TRANSP.                         462
+
+### Filial (nunique=84) top15 ###
+Filial
+Granja Faria S.A. POUSO ALTO      116806
+Katayama Matriz                    93156
+Granja Faria S.A. TO               66815
+Granja Faria Arapongas             51014
+Granja Vitagema                    44088
+Uruave Ltda                        43944
+Granja Faria S.A. Misturador       43439
+Granja Faria S.A Farroupilha       38983
+BL Virada                          35543
+Ovos BL                            23211
+Tamago Goiana                      21290
+BL Barracao                        19930
+Produtora de Ovos Josidith Eir     17011
+ASA MISTURADOR                     16514
+BL Cristalina                      16512
+
+### Ramo (nunique=16) top15 ###
+Ramo
+VAREJO                  454650
+ATACADO                 208030
+NaN                      22652
+CEASA                    13693
+AGRICOLA                  9821
+FOOD SERVICE              8685
+INTERCOMPANY              7420
+B2B                       3575
+Produção - Comercial      3528
+INDUSTRIA                 3411
+A CLASSIFICAR             2721
+EXPORTAÇÃO                 832
+ABATE                      361
+AVICOLA                    228
+INTEGRADO                  205
+
+### Grupo (nunique=3304) top15 ###
+Grupo
+ASSAI                               98208
+MATEUS SUPERMERCADOS                54999
+ATACADAO S.A.                       51275
+CEASA - BOX                         21808
+CARREFOUR                           20173
+CHAMA SUPERMERCADOS                 14540
+ANGELONI                            12923
+MART MINAS DISTRIBUICAO LTDA        11121
+SUPERMERCADO NORDESTÃO LTDA         10795
+ADICAO DISTRIBUICAO EXPRESS LTDA    10512
+ASUN                                 8488
+BRF S A                              8363
+FORT ATACADISTA - COMPER             7995
+REDE KRILL                           7170
+SPANI ATACADISTA                     6421
+
+### Pais (nunique=11) top15 ###
+Pais
+Brasil             691371
+Uruguay             46753
+Estados Unidos        615
+Japão                 560
+Chile                 172
+México                159
+Venezuela             108
+Arábia Saudita         73
+Costa do Marfim        10
+Senegal                 6
+Espanha                 4
+
+### Estado (nunique=25) top15 ###
+Estado
+SP    179286
+MG     87513
+BA     61341
+PR     57890
+RS     50241
+EX     48460
+RJ     46603
+PA     35540
+MA     27003
+SC     20877
+RN     19464
+PE     18048
+DF     15458
+TO     15190
+CE     13756
+
+### Familia (nunique=64) top15 ###
+Familia
+PRODUTO ACABADO COMERCIAL           391531
+PRODUTO ACABADO OVO COMERCIAL       197539
+PRODUTO ACABADO OVO CODORNA          32290
+PRODUCTO TERMINADO COMERCIAL         30889
+PRODUTO ACABADO OVO PASTEURIZADO     17359
+PRODUTO ACABADO OVO CAIPIRA          15066
+PRODUTO ESTERCO                      10522
+ENVASES VENTAS                        9669
+PRODUTO ACABADO OVO FERTIL            7898
+PRODUTO ACABADO ESTERCO               7616
+PRODUCTO HUEVO TERMINADO (MAPLE)      6175
+REVENDA OVO COMERCIAL                 3048
+PRODUTO ACABADO PINTO                 2794
+PRODUTO ACABADO CONSERVA              1461
+EMBALAGENS                            1269
+
+### Nome_Marca (nunique=12) top15 ###
+Nome_Marca
+COMERCIAL          491660
+ARES DO CAMPO       61946
+ESPECIAIS           53460
+OUTRAS RECEITAS     43011
+CODORNA             34537
+ADUBO               18471
+INDUSTRIA           16750
+FERTIL              13141
+ORGANICO             3129
+OUTRAS VENDAS        2878
+TETRAPACK             779
+RECRIA                 69
+
+### UN_Faturada (nunique=12) top15 ###
+UN_Faturada
+CX     654249
+UN      37563
+BDJ     19822
+KG      17339
+UM       9567
+BD       1065
+SC        126
+BAG        88
+M3          6
+TON         4
+M2          1
+LT          1
+
+### Embalagem (nunique=27) top15 ###
+Embalagem
+POLPA                   232740
+PVC 20                  196134
+PVC 30                  116796
+OUTROS                   51610
+GRANEL                   48354
+CODORNA                  33029
+ESTERCO                  17002
+INTEGRAL                 12081
+INCUBAVEIS                8825
+CINTA                     6573
+GEMA                      3825
+INDUSTRIAL IN NATURA      3417
+PINTOS                    2607
+CONSERVA                  1501
+CLARA                     1480
+
+### Agrupamento (nunique=20) top15 ###
+Agrupamento
+GRANDE             256864
+EXTRA              156781
+NaN                 87508
+JUMBO               83181
+CAIPIRA             58956
+CODORNA             33076
+OMEGA + SELENIO     11444
+OMEGA               11370
+SELENIO              9812
+PASTEURIZADO         8934
+MEDIO                7259
+INDUSTRIAL           3722
+PINTOS               2913
+ORGANICO             2681
+PEQUENO              1824
+
+### Derivacao (nunique=76) top15 ###
+Derivacao
+240 UNIDADES         143827
+CAIXA DE 240 OVOS    124608
+240 Unidades          77535
+NaN                   51359
+300 UNIDADES          45186
+CAIXA DE 300 OVOS     41435
+CAIXA DE 360 OVOS     33591
+360 UNIDADES          33472
+300 Unidades          31670
+CAIXA DE 600 OVOS     17274
+CAIXA DE 200 OVOS     16301
+PADRAO                14380
+200 Unidades          13649
+240  UNIDADES         13402
+600 UNIDADES           9987
+
+### Cliente_Fornecedor: nunique=5275 | top10 by count ###
+Cliente_Fornecedor
+SENDAS DISTRIBUIDORA S/A               48502
+CONSUMIDOR FINAL - OVOS BL             21808
+ASSAI ATACADISTA                       13447
+ATACADAO                               10164
+SUPERMERCADOS ABC                       9430
+MIX MATEUS                              8850
+MART MINAS DISTRIBUICAO LTDA            7222
+CARREFOUR COMERCIO E INDUSTRIA LTDA     7040
+BRF S.A.                                6800
+EL DORADO                               6340
+
+### Produto: nunique=884 | top10 by count ###
+Produto
+OVOS BRANCOS GRANDE PVC 10X30         43672
+OVOS BRANCOS EXTRA PVC 12X20          35488
+OVOS BRANCOS GRANDE POLPA 20X12       33458
+OVOS DE CODORNA 20X30                 28115
+OVOS BRANCOS  EXTRA PVC 12X20         26482
+OVOS BRANCOS GRANDE PVC 12X20         21539
+OVOS BRANCOS GRANDE PVC 10X30 IANA    16688
+OVOS VERMELHOS EXTRA PVC 12X20        15569
+OVOS VERMELHOS GRANDE POLPA 20X12     15351
+OVOS VERMELHOS GRANDE PVC 10X30       11068
+
+### Representante: nunique=106 | top10 by count ###
+Representante
+URUAVES LTDA                   46138
+REGINALDO GONCALES DA SILVA    40730
+RUBENS FERREIRA DA CRUZ        36095
+JEFERSON VILANOVA              32258
+CESAR PEREIRA                  29057
+ANTÔNIO MARCOS DE ALMEIDA      28874
+IVANDRO PIANEGONDA             28843
+FILIPE SOARES DE MORAIS        28793
+MELANIA                        26106
+JULIANA SANTOS                 25985
+
+### Cidade: nunique=1454 | top10 by count ###
+Cidade
+SALVADOR          37351
+MONTEVIDEO        33719
+SÃO PAULO         31767
+CURITIBA          23810
+RIO DE JANEIRO    19845
+SAO PAULO         16395
+BRASÍLIA          14861
+NATAL             10416
+JUIZ DE FORA       9486
+BELO HORIZONTE     9435
+
+### nome_transportadora: nunique=218 | top10 by count ###
+nome_transportadora
+INDUSTRIA E COMERCIO DE ALIMENTOS IANA LTDA.          92825
+GRANJA FARIA S.A                                      78046
+GRANJA FARIA S.A.                                     50990
+BL CONSERVAS E ALIMENTOS LTDA                         38407
+AVIARIO SANTO ANTONIO LTDA                            12749
+PRODUTORA DE OVOS JOSIDITH LTDA                       10248
+D P B AVICULTURA - COMERCIO VAREJISTA DE OVOS LTDA     9679
+TAMAGO PRODUCAO DE OVOS LTDA                           8912
+TRANSPORTADORA PADRE VITOR LTDA                        8678
+ALVES LOGISTICA LTDA                                   7619
+
+### NUMERIC SUMMARY ###
+                      count         mean            std          min         25%     50%      75%           max
+Preco_UN           739831.0   226.591155   45172.075106  -7453576.33    0.028400  138.00   175.00  3.525690e+07
+Qtd_Faturada       739831.0  1961.541892   35956.406864  -1051494.00    1.000000    4.00    30.00  5.176466e+06
+Preco_Faturado     739831.0   225.644311   45172.083725  -7453576.33    0.028400  138.00   175.00  3.525690e+07
+Valor_Bruto        739831.0  5918.583142   54470.404037  -7453576.33  107.300000  535.50  3360.00  3.525690e+07
+Valor_Desconto     739831.0   233.797562    1479.303540    -62964.00    0.000000    0.00    42.00  6.296400e+04
+Valor_Liquido      739831.0  5113.079125   51037.082147  -7453576.33    0.000000  355.68  2400.00  3.525690e+07
+Perc_Desconto      739831.0     3.570410       4.114476         0.00    0.000000    3.00     5.00  3.005000e+01
+Valor_Icms         739831.0    41.990982     554.024434         0.00    0.000000    0.00     0.00  5.598169e+04
+Valor_Pis          739831.0     4.808157      86.395343     -4819.06    0.000000    0.00     0.00  1.734072e+04
+Valor_Cofins       739831.0    20.187311     353.229395    -22196.86    0.000000    0.00     0.00  5.107200e+04
+CX_360             739633.0  4796.173749  643634.530887 -38782800.00    0.555556    3.00    24.00  2.366000e+08
+CX360_IND          739831.0    59.722536    1616.935077    -92400.00    0.000000    2.00    16.67  1.051512e+06
+Valor_Bruto_Total  739831.0  5901.855805   54468.978902  -7453576.33   60.000000  510.00  3345.75  3.525690e+07
+frete_item         739831.0    75.054568    2706.099387   -125003.17    0.000000    0.00     0.00  1.884871e+05
+km                 642737.0   152.157131    2939.072733         0.00    0.000000    0.00     0.00  9.999900e+04
+Qtde_Nova          686429.0   257.467894     168.057191         0.00  240.000000  240.00   300.00  1.080000e+04
+VlrCnv2_der        691991.0    29.761003     167.396092         0.00   10.000000   12.00    20.00  1.080000e+04
+
+### Valor_Liquido SUM by year ###
+               sum         mean   count
+_ano                                   
+2025  2.787284e+09  5731.709255  486292
+2026  9.955301e+08  3926.536291  253539
+
+### Valor_Liquido SUM by Tipo_NF x year ###
+_ano                  2025          2026
+Tipo_NF                                 
+NF Devolução -1.217135e+08 -5.171752e+07
+NF Serviço    5.889213e+06  8.652047e+05
+NF Venda      2.903109e+09  1.046382e+09
