@@ -50,19 +50,32 @@ def fig_div(fig, h=360, title=None, legend_bottom=False):
     return fig.to_html(include_plotlyjs=False, full_html=False,
                        config={"displayModeBar": False, "responsive": True})
 
+def _br(v, dec=1):
+    """PT-BR number: thousands '.' decimal ','."""
+    s = f"{v:,.{dec}f}"
+    return s.replace(",", "§").replace(".", ",").replace("§", ".")
+
 def fmt_brl(v, dec=1):
-    """Format a number as R$ with M/bi suffix."""
+    """Format a number (in R$) with mi/bi suffix, PT-BR style."""
     a = abs(v)
-    if a >= 1e9:  return f"R$ {v/1e9:.{dec}f} bi"
-    if a >= 1e6:  return f"R$ {v/1e6:.{dec}f} mi"
-    if a >= 1e3:  return f"R$ {v/1e3:.0f} mil"
-    return f"R$ {v:.0f}"
+    if a >= 1e9:  return f"R$ {_br(v/1e9,dec)} bi"
+    if a >= 1e6:  return f"R$ {_br(v/1e6,dec)} mi"
+    if a >= 1e3:  return f"R$ {_br(v/1e3,0)} mil"
+    return f"R$ {_br(v,0)}"
+
+def fmt_brl_M(v_in_millions, dec=1):
+    """Input already in R$ millions."""
+    return fmt_brl(v_in_millions*1e6, dec)
 
 def fmt_num(v, dec=1):
     a = abs(v)
-    if a >= 1e6:  return f"{v/1e6:.{dec}f}M"
-    if a >= 1e3:  return f"{v/1e3:.0f}k"
-    return f"{v:.0f}"
+    if a >= 1e6:  return f"{_br(v/1e6,dec)} mi"
+    if a >= 1e3:  return f"{_br(v/1e3,0)} mil"
+    return _br(v,0)
+
+def fmt_pct(v, dec=1, signed=True):
+    sign = "+" if (v >= 0 and signed) else ""
+    return f"{sign}{_br(v,dec)}%"
 
 def kpi_card(value, label, delta=None, delta_good=True, sub=None):
     d = ""
