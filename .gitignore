@@ -1,0 +1,6 @@
+# Raw & intermediate data (large / sensitive sales data — do not commit)
+data/
+*.xlsx
+*.parquet
+__pycache__/
+*.pyc
